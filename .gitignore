@@ -1,0 +1,68 @@
+# Gradle
+.gradle/
+**/build/
+build/
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+/local.properties
+/.idea/
+/*.iml
+*.iml
+.idea_modules/
+
+# Kotlin / Java
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+
+# Android
+*.apk
+*.ap_
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin KAPT
+/kapt/
+/kotlinDaemon/
+/kotlin-build/
+
+# IntelliJ / Android Studio
+.DS_Store
+out/
+.idea/
+workspace.xml
+tasks.xml
+gradle.xml
+buildSrc/
+*.iml
+modules.xml
+deployment/
+
+# Generated files
+generated/
+**/generated/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+tmp/
+temp/
+
+# IDE-specific
+.vscode/
+*.swp
+
+# Presentations
+*.pptx
+*.pdf

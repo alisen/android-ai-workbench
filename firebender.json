@@ -1,0 +1,8 @@
+{
+  "ignore": [
+    "**/secrets.properties",
+    "**/.env",
+    "**/*.key",
+    "**/*.pem"
+  ]
+}
